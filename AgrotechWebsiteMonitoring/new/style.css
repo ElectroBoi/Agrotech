@@ -1,0 +1,51 @@
+body {
+  font-family: Arial, sans-serif;
+  text-align: center;
+  background: #ffffff;
+  margin: 0;
+  padding: 0;
+}
+
+h1 {
+  color: #333;
+  margin-top: 20px;
+}
+
+h2 {
+  color: #444;
+  margin: 20px 0 10px;
+}
+
+.button {
+  padding: 15px 30px;
+  font-size: 18px;
+  margin: 10px;
+  cursor: pointer;
+  border: none;
+  border-radius: 8px;
+  color: white;
+}
+
+.on {
+  background-color: #28a745;
+}
+
+.off {
+  background-color: #dc3545;
+}
+
+#chart-container {
+  width: 90%;
+  max-width: 700px;
+  margin: 20px auto;
+}
+
+canvas {
+  display: block;
+  margin: 0 auto;
+}
+
+#radialGauge {
+  max-width: 250px;
+  margin: 10px auto 30px;
+}
